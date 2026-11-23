@@ -231,7 +231,7 @@ export async function createBooking(
   const appUrl =
     process.env.APP_URL ||
     process.env.NEXT_PUBLIC_APP_URL ||
-    "http://localhost:3000";
+    "https://ai-powered-hvac-marketplace-saas-cr.vercel.app";
   const bookingUrl = `${appUrl}/booking/${result.id}?token=${result.token}`;
 
   if (input.customerEmail) {

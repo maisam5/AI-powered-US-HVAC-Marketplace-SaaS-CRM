@@ -9,7 +9,7 @@ async function fetchBusinessMeta(slug: string): Promise<BusinessDetail | null> {
     const baseUrl =
       process.env.NEXT_PUBLIC_APP_URL ||
       process.env.AUTH_URL ||
-      "http://localhost:3000";
+      "https://ai-powered-hvac-marketplace-saas-cr.vercel.app";
     const res = await fetch(
       `${baseUrl}/api/businesses/${encodeURIComponent(slug)}`,
       { next: { revalidate: 300 } }

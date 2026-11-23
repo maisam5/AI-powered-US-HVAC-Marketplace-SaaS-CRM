@@ -22,7 +22,7 @@ export async function POST(req: NextRequest) {
       req.headers.get("origin") ||
       process.env.APP_URL ||
       process.env.NEXT_PUBLIC_APP_URL ||
-      "http://localhost:3000";
+      "https://ai-powered-hvac-marketplace-saas-cr.vercel.app";
 
     const checkoutSession = await stripe.checkout.sessions.create({
       mode: "subscription",
